@@ -11,11 +11,10 @@
 
 ![image](https://user-images.githubusercontent.com/13928713/108711453-aea8e780-7515-11eb-9e9e-9190c4de3c4a.png)
 
-4. Créer une sous-variante et l'annoter
-
 4. Partager cette analyse de partie avec d'autres utilisateurs
 
 ## Objectifs secondaires
 
-1. Affichage des annotations en tant réel
+1. Créer une sous-variante et l'annoter
 2. Exportation de la partie annotée
+3. Affichage des annotations en tant réel
