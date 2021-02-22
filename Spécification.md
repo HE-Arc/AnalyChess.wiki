@@ -1,4 +1,4 @@
-# AnalyChess Spécification
+# AnalyChess - Spécification
 
 ## Base de donéées
 
