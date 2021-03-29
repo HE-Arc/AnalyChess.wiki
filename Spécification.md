@@ -27,6 +27,7 @@
 | /api/game | POST | CREATE | Create a game |
 | /api/game/id | PUT | UPDATE | Update the game info according to id |
 | /api/game/id | DELETE | DELETE | Delete the game according to id | 
+| /api/Je
 
 
 

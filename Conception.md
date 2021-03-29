@@ -41,3 +41,7 @@
 - Mise en place d'une base de données pour sauvegarder les comptes utilisateurs et leurs parties
 - Sauvegarde des parties dans un fichier pgn
 - Sauvegarde de l'analyse dans un json, lié à la partie
+
+## Maquette
+
+![](uploads/maquette_globale.png)
