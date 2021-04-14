@@ -44,4 +44,4 @@
 
 ## Maquette
 
-[maquette](https://imgur.com/AE3yR5g)
+![](https://i.imgur.com/k8U090l.png)
