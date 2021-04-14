@@ -43,5 +43,4 @@
 - Sauvegarde de l'analyse dans un json, lié à la partie
 
 ## Maquette
-
-![](uploads/maquette_globale.png)
+![](https://imgur.com/AE3yR5g)
